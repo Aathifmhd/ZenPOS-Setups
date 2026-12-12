@@ -12,6 +12,7 @@ They are for Windows 10 and 11 (64-bit). Every one is **free to use for 14 days*
 | Retail stores | [ZenPOS Retail](https://github.com/Aathifmhd/ZenPOS-Setups/releases/tag/retail) |
 | Pharmacies | [ZenPOS Pharmacy](https://github.com/Aathifmhd/ZenPOS-Setups/releases/tag/pharmacies) |
 | Gift stores | [ZenPOS Gift Store](https://github.com/Aathifmhd/ZenPOS-Setups/releases/tag/gift-store) |
+| Sri Lankan hotels | [ZenPOS Hotel](https://github.com/Aathifmhd/ZenPOS-Setups/releases/tag/hotels) |
 | Phone stores | [ZenPOS](https://github.com/Aathifmhd/ZenPOS-Master-Mobile-release/releases/latest) |
 
 ## How to install
