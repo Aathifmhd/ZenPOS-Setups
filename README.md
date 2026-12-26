@@ -3,8 +3,6 @@
 Windows setups of **ZenPOS**, the point of sale and back office from [Zenatiq Solutions](https://www.zenatiqsolutions.com), one for each kind of shop.
 They are for Windows 10 and 11 (64-bit). Every one is **free to use for 14 days**. Contact Zenatiq for a subscription where available.
 
-**Vehicle Parts Shop** is currently available as a trial only. Paid activation and owner password resets are not available yet.
-
 
 | For | Setup |
 | --- | --- |
